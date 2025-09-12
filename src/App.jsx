@@ -1,6 +1,8 @@
 
 import { useState } from 'react';
 import BalloonEffect from './BalloonEffect';
+import ConfettiEffect from './ConfettiEffect';
+import SparkleStarsEffect from './SparkleStarsEffect';
 import Slideshow from './Slideshow';
 import Cake from './Cake';
 import SparkleText from './SparkleText';
@@ -35,6 +37,8 @@ function App() {
       <Slideshow images={IMAGES} />
   <Cake candleCount={5} onBlow={handleBlow} />
   <BalloonEffect show={playMusic} />
+  <ConfettiEffect show={playMusic} />
+  <SparkleStarsEffect show={playMusic} />
   {showText && <SparkleText message={`“Happy Birthday yaar! 🎉 Tum hamesha khush raho aur life mein sab kuch amazing mile. Cheers to another awesome year of fun aur dosti!” `} />}
       <MusicPlayer src={MUSIC_SRC} play={playMusic} />
       {/* Confetti effect can be added here or inside SparkleText */}
